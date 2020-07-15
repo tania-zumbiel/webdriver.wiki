@@ -24,7 +24,7 @@ The changes need to be reversed before committing the file back to GitHub.
 
 **To run tests locally**, the following commands can be used:  
 
-`npm test -- --tag teams` (automated checks, that verify main controls, navigation and filters work, also check all existing user role privileges and access to different parts of the app for every user level. No test data is created when this test suit is running). 
+`npm test -- --tag teams` (automated checks, that verify main controls, navigation and filters work, also check all existing user role privileges and access to different parts of the app for every user level. No test data is created when this test suite is running). 
 
 `npm test -- --tag e2e` (automated checks that are based on adding basic test data through UI – creating a test deployment, deploying to test assets, deleting deployment, creating new location and customer, applying newly created data to an existing test device, verifying alarms and assets filters). 
 
