@@ -28,7 +28,7 @@ The changes need to be reversed before committing the file back to GitHub.
 
 `npm test -- --tag e2e` (automated checks that are based on adding basic test data through UI – creating a test deployment, deploying to test assets, deleting deployment, creating new location and customer, applying newly created data to an existing test device, verifying alarms and assets filters). 
 
-`npm test -- --tag cleanup` (removes data that was created during the e2e test suite run). 
+`npm test -- --tag cleanUp` (removes data that was created during the e2e test suite run). 
 
 or a few tags can be used combined in one command, so the tests run one after another:  
 
