@@ -24,15 +24,17 @@ The changes need to be reversed before committing the file back to GitHub.
 
 **To run tests locally**, the following commands can be used:  
 
-`npm test -- --tag teams` (automated checks to verify that main controls, navigation and filters work; also check all existing user role privileges and access to different parts of the app for every user level. No test data is created when this test suite is running). 
+`npm test -- --tag docs` (automated checks to verify that main controls, navigation links and documentation pages work; no test data is created when this test suite is running). 
 
-`npm test -- --tag e2e` (automated checks that are based on adding basic test data through UI – creating a test deployment, deploying to test assets, deleting deployment, creating new location and customer, applying newly created data to an existing test device, verifying alarms and assets filters). 
+`npm test -- --tag e2e` (automated checks that are based on adding basic test data through UI – creating a test device type, device, profile, alert group and adding a test shipment and checking if it functions properly, verifying that main controls, navigation and filters work). 
 
-`npm test -- --tag cleanUp` (removes data that was created during the e2e test suite run). 
+`npm test -- --tag cleanUp` (removes data that was created during the e2e test suite run).
 
-or a few tags can be used combined in one command, so the tests run one after another:  
+`npm test -- --tag prodUT` (automated checks that run on production environment and verify main user role (admin, power user, user) privileges and access to different parts of the app for every user level; no test data is created when this test suite is running).
 
-`npm test -- --tag e2e --tag teams`
+a few tags can be used combined in one command to start a few test suites at once:  
+
+`npm test -- --tag e2e --tag docs`
 
 Using `npm test` is not recommended as it will trigger all existing tests to run at once
 
