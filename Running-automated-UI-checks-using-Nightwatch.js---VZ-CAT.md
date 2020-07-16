@@ -11,7 +11,7 @@ Nightwatch uses the WebDriver API to perform the browser automation related task
 
 3. **Download** credentials.js file and place it to tests/testUtils/ folder
 
-In the credentials.js file, point `pageUrl` to the environment where you would like to run the tests. `http://localhost:3001/` is a default value
+In the credentials.js file, point `pageUrl` to the environment where you would like to run the tests. `http://localhost:3000` is a default value
 
 A configuration file nightwatch.conf.js  contains all the necessary settings for the available browser drivers, including setup for running with Selenium Server. The tests are running in headless mode by default. If otherwise is desired in order to start the browser and observe the automated testing process, remove the following lines from nightwatch.conf.js:  
 
