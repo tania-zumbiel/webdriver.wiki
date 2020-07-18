@@ -24,7 +24,7 @@ The changes need to be reversed before committing the file back to GitHub.
 
 **To run tests locally**, the following commands can be used:  
 
-`npm test -- --tag docs` (automated checks to verify that main controls, navigation links and documentation pages work; no test data is created when this test suite is running). 
+`npm test -- --tag travis` (automated checks to verify that pagination, navigation links and user roles privileges work; no test data is created when this test suite is running). 
 
 `npm test -- --tag e2e` (automated checks that are based on adding basic test data through UI – creating a test device type, device, profile, alert group and adding a test shipment and checking if it functions properly, verifying that main controls, navigation and filters work). 
 
@@ -34,7 +34,7 @@ The changes need to be reversed before committing the file back to GitHub.
 
 a few tags can be used combined in one command to start a few test suites at once:  
 
-`npm test -- --tag e2e --tag docs`
+`npm test -- --tag e2e --tag travis`
 
 Using `npm test` is not recommended as it will trigger all existing tests to run at once
 
