@@ -32,6 +32,8 @@ The changes need to be reversed before committing the file back to GitHub.
 
 `npm test -- --tag prodUT` (automated checks that run on production environment and verify main user role (admin, power user, user) privileges and access to different parts of the app for every user level; no test data is created when this test suite is running).
 
+`npm test -- --tag docs` (verifies that the support page and all the documents load and work for different users). 
+
 a few tags can be used combined in one command to start a few test suites at once:  
 
 `npm test -- --tag e2e --tag travis`
