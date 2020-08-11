@@ -27,9 +27,7 @@ The changes need to be reversed before committing the file back to GitHub.
 
 `npm test -- --tag e2e` (automated checks that are based on adding basic test data through UI – creating a new area in the hierarchy, adding a new test address to test managing notifications and checking if it functions properly, verifying that main controls, navigation and buttons work). 
 
-a few tags can be used combined in one command to start a few test suites at once:  
-
-`npm test -- --tag e2e --tag travis`
+A few tags can be used combined in one command to start a few test suites at once.
 
 Using `npm test` is not recommended as it will trigger all existing tests to run at once
 
